@@ -1,5 +1,10 @@
 [
   {
+    "cim": "Órarend",
+    "leiras": "Egy órarend alkalmazás C nyelv használatával. Claude Code segítségével készült. Csak is C használatával így extrém gyors.",
+    "githubLink": "https://github.com/blurzzd/c-timetable"
+  },
+  {
     "cim": "Kitalált cég weboldala",
     "leiras": "Egy képzeletbeli cég weboldala HTML és CSS használatával. Projektmunka ként készült. IKT órára a csapattal.",
     "githubLink": "https://github.com/blurzzd/projectmunkaceg"
