@@ -1,5 +1,10 @@
 [
   {
+    "cim": "Költözés",
+    "leiras": "Egy pár új projekt majd saját git szerverre fog költözni mert R* a Githubon levenné DMCA-vel sajnos. :(",
+    "githubLink": "https://github.com/blurzzd/"
+  },
+  {
     "cim": "Órarend",
     "leiras": "Egy órarend alkalmazás C nyelv használatával. Claude Code segítségével készült. Csak is C használatával így extrém gyors.",
     "githubLink": "https://github.com/blurzzd/c-timetable"
