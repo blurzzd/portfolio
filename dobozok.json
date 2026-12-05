@@ -5,6 +5,11 @@
     "githubLink": "https://github.com/blurzzd/"
   },
   {
+    "cim": "ASCII Karácsonyfa",
+    "leiras": "Egy React Native és Swift alapú iOS alkalmazás, amely ASCII karácsonyfát jelenít meg a Dynamic Islandben és a zárolási képernyőn.",
+    "githubLink": "https://github.com/blurzzd/ascii-christmas-tree"
+  },
+  {
     "cim": "Órarend",
     "leiras": "Egy órarend alkalmazás C nyelv használatával. Claude Code segítségével készült. Csak is C használatával így extrém gyors.",
     "githubLink": "https://github.com/blurzzd/c-timetable"
