@@ -5,6 +5,11 @@
     "githubLink": "https://github.com/blurzzd/"
   },
   {
+    "cim": "RiseAI",
+    "leiras": "Egy SwiftUI alapú iOS ébresztőóra alkalmazás, amely saját MI API kulccsal élő fotós és mozgásos küldetésekkel igazolja az ébredést.",
+    "githubLink": "https://github.com/blurzzd/RiseAI"
+  },
+  {
     "cim": "NutriAI",
     "leiras": "Egy SwiftUI alapú iOS kalória- és tápanyagkövető alkalmazás, amely saját Gemini API kulccsal fotó alapján becsüli az ételeket.",
     "githubLink": "https://github.com/blurzzd/NutriAI"
