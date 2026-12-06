@@ -5,6 +5,11 @@
     "githubLink": "https://github.com/blurzzd/"
   },
   {
+    "cim": "NutriAI",
+    "leiras": "Egy SwiftUI alapú iOS kalória- és tápanyagkövető alkalmazás, amely saját Gemini API kulccsal fotó alapján becsüli az ételeket.",
+    "githubLink": "https://github.com/blurzzd/NutriAI"
+  },
+  {
     "cim": "ASCII Karácsonyfa",
     "leiras": "Egy React Native és Swift alapú iOS alkalmazás, amely ASCII karácsonyfát jelenít meg a Dynamic Islandben és a zárolási képernyőn.",
     "githubLink": "https://github.com/blurzzd/ascii-christmas-tree"
