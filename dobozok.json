@@ -5,6 +5,11 @@
     "githubLink": "https://github.com/blurzzd/"
   },
   {
+    "cim": "VoxelVerse",
+    "leiras": "Egy Tauri és Rust alapú Windows-alkalmazás, amely animált dalszöveget jelenít meg az asztalon, a zenelejátszással szinkronban.",
+    "githubLink": "https://github.com/blurzzd/voxelverse"
+  },
+  {
     "cim": "RiseAI",
     "leiras": "Egy SwiftUI alapú iOS ébresztőóra alkalmazás, amely saját MI API kulccsal élő fotós és mozgásos küldetésekkel igazolja az ébredést.",
     "githubLink": "https://github.com/blurzzd/RiseAI"
