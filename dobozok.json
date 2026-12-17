@@ -5,6 +5,11 @@
     "githubLink": "https://github.com/blurzzd/"
   },
   {
+    "cim": "GitHub Team Hub",
+    "leiras": "Egy többplatformos asztali alkalmazás fejlesztőcsapatoknak, amely GitHub-ügyekből Kanban-feladatokat hoz létre, és valós időben szinkronizálja a változásokat.",
+    "githubLink": "https://github.com/blurzzd/github-team-hub"
+  },
+  {
     "cim": "VoxelVerse",
     "leiras": "Egy Tauri és Rust alapú Windows-alkalmazás, amely animált dalszöveget jelenít meg az asztalon, a zenelejátszással szinkronban.",
     "githubLink": "https://github.com/blurzzd/voxelverse"
