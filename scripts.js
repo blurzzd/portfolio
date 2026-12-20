@@ -75,6 +75,7 @@ document.addEventListener("DOMContentLoaded", () => {
     "Helló, én Blurzz vagyok.",
     "15 éves vagyok, és Szoftverfejlesztő és Tesztelő szakon tanulok.",
     "A legtöbb projektet HTML, CSS és JavaScript használatával készítem.",
+    "Uncaught TypeError: Cannot read properties of undefined (reading 'length')",
     "Nézzmeg őket a lenti kockákban, és ha tetszik valamelyik, kattints a Forráskód gombra.",
   ];
 
